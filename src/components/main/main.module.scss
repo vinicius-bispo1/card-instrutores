@@ -1,0 +1,45 @@
+.main {
+  height: calc(100vh - 100px);
+  
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: row-reverse;
+  padding: 0 16px;
+
+  form {
+    height: 50vh;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+
+    h2 {
+      text-align: center;
+      color: #2a5159;
+    }
+
+    input {
+      width: 100%;
+      display: block;
+      padding: 10px;
+      border: 2px solid #2a5159;
+      border-radius: 5px;
+    }
+
+    button {
+      padding: 10px;
+      border: 2px solid #2a5159;
+      border-radius: 5px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+  }
+}
+
+.section {
+    flex: 2;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
